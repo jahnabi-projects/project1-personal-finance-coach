@@ -1,0 +1,10 @@
+# Core
+numpy==2.1.1
+pandas==3.0.5
+scikit-learn==1.9.0
+
+# UI (install to run Streamlit dashboards)
+# Pinned as broad major-version ranges to avoid over-constraining environments.
+streamlit>=1.0,<2
+altair>=5,<6
+
