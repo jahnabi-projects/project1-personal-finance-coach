@@ -1,4 +1,4 @@
-# ClearLedger — Personal Finance Coach & Spending Analyzer
+# ClearLedger: Personal Finance Coach & Spending Analyzer
 
 ClearLedger turns raw transaction exports into actionable, personalized guidance **without manual tagging**. This project implements an end-to-end pipeline that ingests the provided datasets, cleans/enriches transactions, produces analytics, predicts **days remaining until a user hits their monthly discretionary limit**, generates top-3 spend reduction recommendations, emits threshold-based alerts, and provides simple Streamlit UIs (dashboard + chat coach).
 
